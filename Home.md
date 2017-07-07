@@ -1,4 +1,4 @@
-TERPO is a mod to Conan Exiles that incorporates various changes suite to The Exiled RPPVP server.
+The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates various changes suite to The Exiled RPPVP server.
 
 # List of changes
 
@@ -6,7 +6,7 @@ TERPO is a mod to Conan Exiles that incorporates various changes suite to The Ex
 
 * The bonus damage multiplier from Strength and Accuracy is set from 0.015 to 0.15 per point.
 > **Note:** This is in conjunction with weapon damage being lowered, which leads to less damage with a low attribute score, but more damage with a high score, compared to vanilla CE.
-* The bonus armor value from Agility is set to 5 from 1 per point.
+* The bonus armor value from Agility is set from 1 to 5 per point.
 
 ## Feats, Recipes, and Crafting
 
