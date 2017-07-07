@@ -1,4 +1,4 @@
-The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates various changes suit to The Exiled RPPVP server.
+The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates various changes suit to The Exiled RPPVP server. It was created by NorseKorean and is being maintained by Tirocupidus.
 
 # List of changes
 
