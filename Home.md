@@ -31,7 +31,7 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 * Making shaped wood leaves a byproduct of bark.
 * All potions and poisons require a flask of water.
 * Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
-* Gut Rot can be made and used to poison food. Poisoned food will damage the player by 5% ever 2 seconds for 60 seconds for a total of 150% damage. You need to use aloe potions to stay alive, or a cureall to cancel the effect.
+* Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
 
 ## Game Mechanics
 
