@@ -52,7 +52,7 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 * Javelins and throwing axes are stackable to 5.
 * Clothing has armor and poise values equal to 75% of the same-tier armor.
 
-= Mod Compatibility +
+= Mod Compatibility =
 
 * Recipes for The Exiled Enhanced Tableware and Pythagoras are included in TERPO feats.
 * The TERPO Feats table is completely remade, so any mods that mess with feats might not play well.
