@@ -34,11 +34,13 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 * All potions and poisons require a flask of water.
 * Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
 * Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
+* Thralls with special recipes can have those items queued by anyone, regardless of their character knowledge.
 
 == Game Mechanics ==
 
 * All placeables (not buildings) refund themselves when dismantled.
 * ThrallExclusionRadius changed from 500 to 250, allowing placeable thralls to be placed closer together.
+* Steam IDs on name plates are hidden.
 
 == Harvesting ==
 
@@ -51,6 +53,8 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 * Weapons have their damage lowered.
 * Javelins and throwing axes are stackable to 5.
 * Clothing has armor and poise values equal to 75% of the same-tier armor.
+* Barrels and small barrels are containers with capacities of 15 and 5.
+* Palisade damage increased from 24 to 50.
 
 = Mod Compatibility =
 
