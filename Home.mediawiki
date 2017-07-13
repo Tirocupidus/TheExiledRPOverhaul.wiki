@@ -60,3 +60,7 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 
 * Recipes for The Exiled Enhanced Tableware and Pythagoras are included in TERPO feats.
 * The TERPO Feats table is completely remade, so any mods that mess with feats might not play well.
+* Changes to vanilla assets:
+** BasePlayerChar
+** BP_ProgressionSystem
+** BP_ServerSettings
