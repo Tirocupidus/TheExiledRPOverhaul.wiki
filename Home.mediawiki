@@ -9,6 +9,9 @@ The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates variou
 * The bonus damage multiplier from Strength and Accuracy is set from 0.015 to 0.15 per point.
 <blockquote>Note: This is in conjunction with weapon damage being lowered, which leads to less damage with a low attribute score, but more damage with a high score, compared to vanilla CE.</blockquote>
 * The bonus armor value from Agility is set from 1 to 5 per point.
+* The bonus health from Vitality is set from 12 to 15 per point.
+* The bonus stamina from Grit is set from 3 to 10 per point.
+* The bonus Encumbrance is set from 5 to 10 per point.
 
 == Feats, Recipes, and Crafting ==
 
@@ -35,6 +38,12 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 * Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
 * Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
 * Thralls with special recipes can have those items queued by anyone, regardless of their character knowledge.
+* Barrels require some iron to craft.
+* The chest wrap and loincloth are craftable.
+* The basic Darfari tent is craftable.
+* Making clothing doesn't require an armorer's bench.
+* Abysmal arrows and bolts are crafted 50 at a time, still requiring only 1 abysmal fang.
+* Yellow dye is crafted with a yellow lotus blossom instead of ichor.
 
 == Game Mechanics ==
 
@@ -55,6 +64,8 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 * Clothing has armor and poise values equal to 75% of the same-tier armor.
 * Barrels and small barrels are containers with capacities of 15 and 5.
 * Palisade damage increased from 24 to 50.
+* Pickaxe has 125% the durability of steel picks/hatchets, but its harvest rate is 90% of those.
+* Hyena armor's armor values are lowered slightly to be on par with medium leather.
 
 = Mod Compatibility =
 
