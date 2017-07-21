@@ -71,7 +71,7 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 
 ==== Weapons ====
 
-* Weapons have their damage lowered. (See [[#attributes|Attributes]])
+* Weapons have their damage lowered. (See [[Home#attributes|Attributes]])
 * Javelins and throwing axes are stackable to 5.
 
 ==== Tools ====
