@@ -13,9 +13,21 @@ The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates variou
 * The bonus stamina from Grit is set from 3 to 10 per point.
 * The bonus Encumbrance is set from 5 to 10 per point.
 
-== Feats, Recipes, and Crafting ==
+== Crafting ==
 
-=== Feats ===
+* Making shaped wood leaves a byproduct of bark.
+* All potions and poisons require a flask of water.
+* Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
+* Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
+* Thralls with special recipes can have those items queued by anyone, regardless of their feats.
+* Barrels require some iron to craft.
+* The chest wrap and loincloth are craftable.
+* The basic Darfari tent is craftable.
+* Making clothing doesn't require an armorer's bench.
+* Abysmal arrows and bolts are crafted 50 at a time, still requiring only 1 abysmal fang.
+* Yellow dye is crafted with a yellow lotus blossom instead of ichor.
+
+== Feats ==
 
 Feats are completely redesigned into the following [https://github.com/Tirocupidus/TheExiledRPOverhaul/wiki/Professions professions], each with three tiers:
 * Alchemist
@@ -29,21 +41,6 @@ Feats are completely redesigned into the following [https://github.com/Tirocupid
 * Woodsman
 
 T3 feat point costs are quite high—Native and Priest will take all of your points at level 50, while each of the others will leave you enough points to get to T2 in another profession. In addition, many recipes require ingredients made outside of that profession's available recipes, so you often need to forsake T3 to diversify and be self-sufficient, trade for what you need, or join with others who can provide it.
-
-=== Miscellaneous ===
-
-* Tools, weapons, and armor are not repairable, except for tools and weapons made of stone. This is to promote trade. (Looking at allowing the profession that makes an item to also be able to repair that item.)
-* Making shaped wood leaves a byproduct of bark.
-* All potions and poisons require a flask of water.
-* Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
-* Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
-* Thralls with special recipes can have those items queued by anyone, regardless of their character knowledge.
-* Barrels require some iron to craft.
-* The chest wrap and loincloth are craftable.
-* The basic Darfari tent is craftable.
-* Making clothing doesn't require an armorer's bench.
-* Abysmal arrows and bolts are crafted 50 at a time, still requiring only 1 abysmal fang.
-* Yellow dye is crafted with a yellow lotus blossom instead of ichor.
 
 == Game Mechanics ==
 
@@ -63,6 +60,8 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 * Ambrosia is just like Purified Flesh.
 
 === Equipment ===
+
+* Armor, weapons, and tools are not repairable, except for tools and weapons made of stone. This is to promote trade. (Looking at allowing the profession that makes an item to also be able to repair that item.)
 
 ==== Armor ====
 
