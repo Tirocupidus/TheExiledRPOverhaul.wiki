@@ -58,14 +58,30 @@ T3 feat point costs are quite high—Native and Priest will take all of your poi
 
 == Items ==
 
+=== Consumables ===
+
 * Ambrosia is just like Purified Flesh.
+
+=== Equipment ===
+
+==== Armor ====
+
+* Clothing has armor and poise values equal to 75% of the same-tier armor.
+* Hyena armor's armor values are lowered slightly to be on par with medium leather.
+
+==== Weapons ====
+
 * Weapons have their damage lowered.
 * Javelins and throwing axes are stackable to 5.
-* Clothing has armor and poise values equal to 75% of the same-tier armor.
-* Barrels and small barrels are containers with capacities of 15 and 5.
-* Palisade damage increased from 24 to 50.
+
+==== Tools ====
+
 * Pickaxe has 125% the durability of steel picks/hatchets, but its harvest rate is 90% of those.
-* Hyena armor's armor values are lowered slightly to be on par with medium leather.
+
+=== Placeables ===
+
+* Barrels and small barrels are containers with capacities of 15 and 5.
+* Simple Palisade damage increased from 24 to 50. (Palisade Walls still do no damage)
 
 = Mod Compatibility =
 
