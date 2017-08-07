@@ -85,4 +85,3 @@ You gain 1 point at every 5th level until level 40, for a total of 8 points. Tie
 * Changes to vanilla assets:
 ** BasePlayerChar
 ** BP_ProgressionSystem
-** BP_ServerSettings
