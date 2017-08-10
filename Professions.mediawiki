@@ -1,3 +1,5 @@
+You receive 1 point every 5 levels until level 40, for a total of 8 points.
+
 = Survivor =
 {|
 ! Survivor<br />Cost: 0
