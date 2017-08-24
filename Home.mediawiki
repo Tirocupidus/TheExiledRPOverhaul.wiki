@@ -82,11 +82,11 @@ You gain 1 point at every 5th level until level 40, and 2 at 45/50, for a total 
 
 * Barrels and small barrels are containers with capacities of 15 and 5.
 * Simple Palisade damage increased from 24 to 50. (Palisade Walls still do no damage)
-* Chairs, wooden boxes, barrels, and crafting stations are open for everyone. All other containers, doors, signs, and beds have the option to lock or unlock.
+* Chairs, wooden boxes, barrels, and crafting stations are open for everyone. All other containers, doors, signs, and beds have the option to lock or unlock. (Thanks to DeathToMongo for making his Sharables tutorial video.)
 
 === Custom ===
 
-* Parchment can be written (typed) on to create Written Parchment, which can then be passed around as a message or custom lore item. It currently can be crafted only by the Parchmenter thrall, which is a T4/Legendary Tanner obtainable from the Black Hand or Relic Hunters.
+* Parchment can be written (typed) on to create Written Parchment, which can then be passed around as a message or custom lore item. It currently can be crafted only by the Parchmenter thrall, which is a T4/Legendary Tanner obtainable from the Black Hand or Relic Hunters. (Thanks to Foxcat for helping me with this item.)
 
 = Mod Compatibility =
 
