@@ -19,7 +19,6 @@ The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates variou
 * Making shaped wood leaves a byproduct of bark, 1 bark per 4 shaped wood.
 * All potions and poisons require a flask of water.
 * Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
-* Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
 * Barrels require some iron to craft.
 * The chest wrap and loincloth are craftable.
 * The basic Darfari tent is craftable.
