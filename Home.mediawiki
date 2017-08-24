@@ -61,6 +61,7 @@ You gain 1 point at every 5th level until level 40, and 2 at 45/50, for a total 
 === Equipment ===
 
 * Armor, weapons, and tools are not repairable, except for tools and weapons made of stone. This is to promote trade. (Looking at allowing the profession that makes an item to also be able to repair that item.)
+<blockquote>This is temporarily disabled, set to vanilla repair. I'm working on a system that allows you to repair an item at the appropriate crafting station, if you have the knowledge to create that type of item. The system will allow me to not have to mod every repairable item in the data table.<blockquote>
 
 ==== Armor ====
 
