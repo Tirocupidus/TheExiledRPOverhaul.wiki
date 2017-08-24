@@ -65,10 +65,6 @@ You gain 1 point at every 5th level until level 40, and 2 at 45/50, for a total 
 
 ==== Armor ====
 
-* T2 clothing has armor values equal to T1 armor, and poise values equal to 75% of T1 armor.
-* T3 clothing has armor values equal to T2 armor, and poise values equal to 75% of T2 armor.
-* Hyena armor's armor values are lowered slightly to be on par with medium leather.
-
 ==== Weapons ====
 
 * Weapons have their damage lowered. (See [[Home#attributes|Attributes]])
