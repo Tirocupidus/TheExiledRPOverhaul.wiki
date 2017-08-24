@@ -8,6 +8,7 @@ The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates variou
 
 * The bonus damage multiplier from Strength and Accuracy is set from 0.015 to 0.15 per point.
 <blockquote>Note: This is in conjunction with weapon damage being lowered, which leads to less damage with a low attribute score, but more damage with a high score, compared to vanilla CE.</blockquote>
+<blockquote>Both the multipliers and weapon damages are currently set to vanilla values. I'm looking at a way to modify weapon damage without touching the data table, but that might not be feasible to end with an acceptable result.</blockquote>
 * The bonus armor value from Agility is set from 1 to 5 per point.
 * The bonus health from Vitality is set from 12 to 15 per point.
 * The bonus stamina from Grit is set from 3 to 10 per point.
@@ -19,29 +20,32 @@ The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates variou
 * All potions and poisons require a flask of water.
 * Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
 * Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
-* Thralls with special recipes can have those items queued by anyone, regardless of their feats.
 * Barrels require some iron to craft.
 * The chest wrap and loincloth are craftable.
 * The basic Darfari tent is craftable.
 * Making clothing doesn't require an armorer's bench.
 * Abysmal arrows and bolts are crafted 50 at a time, still requiring only 1 abysmal fang.
+* Arrows and bolts except for Abysmal are crafted 10 at a time, requiring 10 branches and 1 arrowhead ingredient.
 * Yellow dye is crafted with a yellow lotus blossom instead of ichor.
 * Crafting in the Furnace and Tannery now requires the recipe (i.e. works like cauldron).
 * Drawbridge and Greater Wheel of Pain now require Bricks instead of Hardened Bricks.
 * Explosive jar now requires a ceramic jug instead of earthenware jug.
 * Relic hunter clothing recipes that required leather now require thick leather.
+* Alcohol recipes require less ingredients.
 
 == Feats ==
 
 Feats are completely redesigned into [https://github.com/Tirocupidus/TheExiledRPOverhaul/wiki/Professions professions], each with three tiers.
 
-You gain 1 point at every 5th level until level 40, for a total of 8 points. Tiers 1/2/3 cost 1/1/4, except for Native/Priest, which cost 1/3/4.
+You gain 1 point at every 5th level until level 40, and 2 at 45/50, for a total of 12 points. Tiers 1/2/3/4 cost 1/1/4/4, except for Native/Priest, which cost 1/3/4, and Provisioner, which costs 1/1/1.
 
 == Game Mechanics ==
 
 * All placeables (not buildings) refund themselves when dismantled.
 * ThrallExclusionRadius changed from 500 to 250, allowing placeable thralls to be placed closer together.
 * Steam IDs on name plates are hidden.
+* Climbing applies a Stamina Drain debuff, that drains stamina every second. The drain is worse with higher encumbrance and heavier armor, and is lessened by climbing gear.
+* Recipes/Feats that you can learn from game world objects/NPCs require you to have a related prerequisite feat. The Mountaineer will not teach you how to craft climbing gear, those have been placed into the Engineer profession.
 
 == Harvesting ==
 
@@ -67,7 +71,7 @@ You gain 1 point at every 5th level until level 40, for a total of 8 points. Tie
 ==== Weapons ====
 
 * Weapons have their damage lowered. (See [[Home#attributes|Attributes]])
-* Javelins and throwing axes are stackable to 5.
+<blockquote>Temporarily disabled (set to vanilla values)</blockquote>
 
 ==== Tools ====
 
