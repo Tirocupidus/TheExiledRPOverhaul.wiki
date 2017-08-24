@@ -16,7 +16,7 @@ The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates variou
 
 == Crafting ==
 
-* Making shaped wood leaves a byproduct of bark.
+* Making shaped wood leaves a byproduct of bark, 1 bark per 4 shaped wood.
 * All potions and poisons require a flask of water.
 * Yellow Lotus Potion isn't craftable, but can still be spawned in by an admin.
 * Gut Rot can be made and used to poison food. Poisoned food will damage the character that consumes it every 2 seconds for 60 seconds. You can counteract it with aloe potions or cancel it with a cureall, but if left untreated, it will kill.
@@ -32,6 +32,8 @@ The Exiled RP Overhaul (TERPO) is a mod to Conan Exiles that incorporates variou
 * Explosive jar now requires a ceramic jug instead of earthenware jug.
 * Relic hunter clothing recipes that required leather now require thick leather.
 * Alcohol recipes require less ingredients.
+* Recipes/Feats that you can learn from game world objects/NPCs require you to have a related prerequisite feat. The Mountaineer will not teach you how to craft climbing gear, those have been placed into the Engineer profession.
+* Many refined resources can be crafted by T4/Legendary thralls.
 
 == Feats ==
 
@@ -45,7 +47,6 @@ You gain 1 point at every 5th level until level 40, and 2 at 45/50, for a total 
 * ThrallExclusionRadius changed from 500 to 250, allowing placeable thralls to be placed closer together.
 * Steam IDs on name plates are hidden.
 * Climbing applies a Stamina Drain debuff, that drains stamina every second. The drain is worse with higher encumbrance and heavier armor, and is lessened by climbing gear.
-* Recipes/Feats that you can learn from game world objects/NPCs require you to have a related prerequisite feat. The Mountaineer will not teach you how to craft climbing gear, those have been placed into the Engineer profession.
 
 == Harvesting ==
 
@@ -81,6 +82,11 @@ You gain 1 point at every 5th level until level 40, and 2 at 45/50, for a total 
 
 * Barrels and small barrels are containers with capacities of 15 and 5.
 * Simple Palisade damage increased from 24 to 50. (Palisade Walls still do no damage)
+* Chairs, wooden boxes, barrels, and crafting stations are open for everyone. All other containers, doors, signs, and beds have the option to lock or unlock.
+
+=== Custom ===
+
+* Parchment can be written (typed) on to create Written Parchment, which can then be passed around as a message or custom lore item. It currently can be crafted only by the Parchmenter thrall, which is a T4/Legendary Tanner obtainable from the Black Hand or Relic Hunters.
 
 = Mod Compatibility =
 
